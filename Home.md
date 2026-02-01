@@ -3,6 +3,8 @@
 This document explains the meaning and calculation logic behind each key on the CRM dashboard.
 
 ---
+## Total income (this month)
+it is the sum of total payment this month and total pending payment this month
 
 ## 1. Total Students
 
