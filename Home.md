@@ -4,7 +4,7 @@ This document explains the meaning and calculation logic behind each key on the 
 
 ## Inquiry Due Date Logic
 status must be follow_up and due_date must be in the past
----
+
 ## Total income (this month)
 it is the sum of total payment this month and total pending payment this month
 
